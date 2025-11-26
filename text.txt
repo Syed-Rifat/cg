@@ -1,0 +1,16 @@
+#basic tamplate
+
+from OpenGL.GL import *
+from OpenGL.GLU import *
+from OpenGL.GLUT import *
+def draw():
+    
+
+
+    glFlush()
+
+glutInit()
+glutInitWindowSize(500,500)
+glutCreateWindow(b"Basic Shape")
+glutDisplayFunc(draw)
+glutMainLoop()
